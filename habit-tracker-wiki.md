@@ -1,4 +1,4 @@
-# habit-tracker wiki
+# 해빗트래커
 
 ## 사용 브랜치 전략 : Github Flow
 
