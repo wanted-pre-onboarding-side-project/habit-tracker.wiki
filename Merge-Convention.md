@@ -42,4 +42,4 @@ Merge TO upstream/main FROM upstream/feature-기능
 
 (한 줄 비우고)
 
-이후 : 배포 버전, PR 메시지
+이후 : 배포 버전 (줄 바꿈), PR 메시지
