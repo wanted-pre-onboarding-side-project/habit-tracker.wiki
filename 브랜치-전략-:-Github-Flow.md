@@ -1,4 +1,4 @@
-## reference
+## Reference
 
 - [참고 링크](https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/)
 
@@ -13,7 +13,7 @@
 | setting-#issue-세팅_이름 | 환경 설정 | all commits           | --no-ff (1st)     |
 
 
-## rules
+## Rules
 
 - `release`, `main`는 항상 최신 상태를 가집니다.
 - `release`, `main`는 commit history 관리 차원에서 분리합니다.
