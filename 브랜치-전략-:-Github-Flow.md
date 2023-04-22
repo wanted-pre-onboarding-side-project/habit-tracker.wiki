@@ -1,16 +1,22 @@
-- main은 항상 release 가능한 최신 상태를 가집니다.
-- 필요한 브랜치를 만들고, 개발 완료 후 main에 `merge` 후 바로 삭제합니다.
-
-- prefix
-    - 기능 : feature-기능_이름
-    - 오류 : hotfix-오류_이름
-    - 설정 : setting-세팅_이름
+## reference
 
 - [참고 링크](https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/)
 
- 예시)
+## Branches
 
-1. 팀레포/main에서 팀레포/feature-$$ 브랜치 생성
-2. 각자 팀레포/feature-$$ 브랜치 기반으로 개인/feature-$$ 작업
-3. 개인/feature-$$ 작업 완료 후 팀레포/feature-$$ 로 pr 후 merge
-4. 팀레포/feature-$$ => 팀레포/main 으로 pr 후 merge, feature-$$ 브랜치는 삭제
+| name                     | use       | history               | Github merge type | examples                                |
+| :---:                    | ---       | :---:                 | ---               | ---                                     |
+| release                  | 배포      | (only) Branches merge | squash (2nd)      |
+| main                     |           | all commits           | --no-ff (1st)     |
+| feature-#issue-기능_이름 | 기능 개발 | all commits           | --no-ff (1st)     | feature-#30-header_controller_dashboard |
+| hotfix-#issue-오류_이름  | 버그 해결 | all commits           | --no-ff (1st)     | hotfix-#31-prettier_unavailable         |
+| setting-#issue-세팅_이름 | 환경 설정 | all commits           | --no-ff (1st)     |
+
+
+## rules
+
+- `release`, `main`는 항상 최신 상태를 가집니다.
+- `release`, `main`는 commit history 관리 차원에서 분리합니다.
+- `main` :point_right: `release` PR, MERGE는 CI&CD로 자동화합니다.
+    - squash 세부 규칙은 논의 예정
+- 어떤 브랜치도 삭제하지 않습니다.
